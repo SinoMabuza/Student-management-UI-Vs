@@ -1,11 +1,13 @@
 import './App.css'
+import StudentCard from './services/StudentService';
 
 
 function App() {
   return (
     <div>
       <h1>Student Management System</h1>
-      <p>Welcome to our React application!</p>
+
+       <StudentCard/>
     </div>
   );
 }
